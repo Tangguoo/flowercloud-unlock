@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<title>FlowerCloud 訂閱自動解鎖 · 設定</title>
+<style>
+  body { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; max-width: 640px; margin: 40px auto; padding: 0 20px; line-height: 1.7; color: #222; }
+  h1 { font-size: 20px; }
+  label { font-weight: 600; display: block; margin-top: 24px; }
+  input { width: 100%; padding: 10px; font-size: 14px; border: 1px solid #bbb; border-radius: 8px; box-sizing: border-box; }
+  button { margin-top: 16px; padding: 10px 22px; font-size: 14px; border: 0; border-radius: 8px; background: #222; color: #fff; cursor: pointer; }
+  #msg { margin-top: 12px; font-size: 14px; }
+  .hint { color: #666; font-size: 13px; }
+  code { background: #f0f0f0; padding: 1px 5px; border-radius: 4px; }
+</style>
+</head>
+<body>
+<h1>FlowerCloud 訂閱自動解鎖 · 設定</h1>
+<p>把你自己的 FlowerCloud 產品頁連結貼進來，儲存後擴充就會開始工作。連結長這樣：</p>
+<p><code>https://flowercloud.net/clientarea.php?action=productdetails&amp;id=你的產品編號</code></p>
+<p class="hint">找法：登入 FlowerCloud → 產品服務 → 我的產品與服務 → 點進你的套餐，瀏覽器網址列那條就是。</p>
+
+<label for="url">產品頁連結</label>
+<input id="url" type="url" placeholder="https://flowercloud.net/clientarea.php?action=productdetails&id=123456">
+<button id="save">儲存</button>
+<div id="msg"></div>
+
+<p class="hint" style="margin-top:32px">
+  運行方式：每天 08:00–凌晨 02:00（電腦本地時間）自動檢查；訂閱被鎖就自動點擊「打開訂閱更新開關」；
+  登入過期會自動登入（第一次請手動登入一次，帳密只存在這台電腦的擴充儲存裡，不上傳）；
+  只保留一個釘選的守護分頁。02:00–08:00 休息。
+</p>
+<script src="options.js"></script>
+</body>
+</html>
