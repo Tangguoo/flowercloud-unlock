@@ -26,11 +26,11 @@ FlowerCloud locks the subscription update switch after a while. When it's locked
 
 ### Step 1 — Download the extension files
 
-1. At the top of this GitHub page, click the green **Code** button.
-2. In the menu that opens, click **Download ZIP**. Your browser downloads a file named `flowercloud-unlock-main.zip`.
+1. On the right side of this GitHub page, click **Releases**, then open the latest release.
+2. Under **Assets**, click `flowercloud-unlock-v1.0.0.zip` to download it. (Don't download the "Source code" files — you want the `flowercloud-unlock-v1.0.0.zip` one.)
 3. Find that ZIP file (usually in your **Downloads** folder), right-click it, and choose **Extract All…** (Windows) or double-click it (Mac).
-4. You now have a folder named `flowercloud-unlock-main`. Inside it are `README.md` and an `extension` folder.
-5. Move the whole `flowercloud-unlock-main` folder somewhere permanent, for example your Documents folder or the D: drive. **Do not delete or rename it afterwards** — Chrome loads the extension from this folder every time it starts. If you delete the folder, the extension stops working.
+4. Inside are `README.md` and an `extension` folder.
+5. Move the extracted folder somewhere permanent, for example your Documents folder or the D: drive. **Do not delete or rename it afterwards** — Chrome loads the extension from this folder every time it starts. If you delete the folder, the extension stops working.
 
 ### Step 2 — Load it into Chrome
 
@@ -38,7 +38,7 @@ FlowerCloud locks the subscription update switch after a while. When it's locked
 2. In the address bar, type `chrome://extensions` and press Enter.
 3. Turn on **Developer mode** — the switch in the top-right corner of the page.
 4. Three buttons appear near the top-left. Click **Load unpacked**.
-5. A folder picker opens. Navigate into your `flowercloud-unlock-main` folder, select the **`extension`** folder inside it (select the folder itself, don't open it), then click **Select Folder**.
+5. A folder picker opens. Navigate into the folder you extracted, select the **`extension`** folder inside it (select the folder itself, don't open it), then click **Select Folder**.
 6. A card named **"FlowerCloud 訂閱自動解鎖"** appears in the list. Make sure its switch (bottom-right of the card) is **on**.
 
 That's the installation done. Now do the one-time setup below.
@@ -125,11 +125,11 @@ FlowerCloud 過一段時間就會把訂閱更新開關鎖住，鎖住時訂閱�
 
 ### 第一步 — 下載擴充檔案
 
-1. 在這個 GitHub 頁面上方，點綠色的 **Code** 按鈕。
-2. 在彈出的選單裡點 **Download ZIP**。瀏覽器會下載一個叫 `flowercloud-unlock-main.zip` 的檔案。
+1. 在這個 GitHub 頁面右邊點 **Releases**，打開最新的一個版本。
+2. 在 **Assets** 下面點 `flowercloud-unlock-v1.0.0.zip` 下載。（不要下載 Source code 那兩個，要下載的是 `flowercloud-unlock-v1.0.0.zip`。）
 3. 找到這個 ZIP 檔（通常在**下載**資料夾裡），右鍵點它，選**全部解壓縮…**（Windows），或直接雙擊（Mac）。
-4. 解壓後會得到一個 `flowercloud-unlock-main` 資料夾，裡面有 `README.md` 和一個 `extension` 資料夾。
-5. 把整個 `flowercloud-unlock-main` 資料夾搬到一個固定位置，例如文件資料夾或 D 盤。**之後不要刪掉或改名** — Chrome 每次啟動都是從這個資料夾載入擴充的，刪掉它擴充就不能用了。
+4. 解壓後裡面有 `README.md` 和一個 `extension` 資料夾。
+5. 把解壓出來的資料夾搬到一個固定位置，例如文件資料夾或 D 盤。**之後不要刪掉或改名** — Chrome 每次啟動都是從這個資料夾載入擴充的，刪掉它擴充就不能用了。
 
 ### 第二步 — 載入到 Chrome
 
@@ -137,7 +137,7 @@ FlowerCloud 過一段時間就會把訂閱更新開關鎖住，鎖住時訂閱�
 2. 在網址列輸入 `chrome://extensions`，按 Enter。
 3. 打開**開發人員模式** — 頁面右上角的開關。
 4. 左上方會出現三個按鈕，點**載入未封裝項目**。
-5. 會跳出選擇資料夾的視窗。進到你的 `flowercloud-unlock-main` 資料夾，選取裡面的 **`extension`** 資料夾（選取資料夾本身，不要點進去），然後點**選擇資料夾**。
+5. 會跳出選擇資料夾的視窗。進到你解壓出來的資料夾，選取裡面的 **`extension`** 資料夾（選取資料夾本身，不要點進去），然後點**選擇資料夾**。
 6. 列表裡會出現一張 **「FlowerCloud 訂閱自動解鎖」** 的卡片，確認它右下角的開關是**開啟**狀態。
 
 安裝完成。接著做下面的一次性設定。
